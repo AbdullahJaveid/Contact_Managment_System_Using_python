@@ -43,7 +43,7 @@ GitHub: [@AbdullahJaved](https://github.com/AbdullahJaved)
 
 ```bash
 # Clone the repository (or download the .py file)
-git clone https://github.com/abdullahjaved40/Contact_Managment_System_Using_python
+git clone https://github.com/AbdullahJaved/Contact_Managment_System_Using_python
 
 # Navigate to the project folder
 cd contact-management-system
