@@ -7,7 +7,7 @@ A desktop-based Contact Management System built using **Python**, **Tkinter**, a
 ## 🧑‍💻 Developed By
 
 **Abdullah Javed**
-GitHub: [@abdullahjaved40](https://github.com/abdullahjaved40)
+GitHub: [@AbdullahJaved](https://github.com/AbdullahJaved)
 
 ---
 
