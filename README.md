@@ -47,7 +47,7 @@ GitHub: [@AbdullahJaved](https://github.com/AbdullahJaved)
 git clone https://github.com/AbdullahJaved/Contact_Managment_System_Using_python
 
 # Navigate to the project folder
-cd contact-management-system
+cd Contact_Managment_System_Using_python
 
 # Run the application
 python contact_manager.py
